@@ -1,22 +1,36 @@
 # 🔐 Cybersecurity Threat Analysis Dashboard
 
-An interactive Cybersecurity Threat Analysis Dashboard developed using **Microsoft Power BI** to analyze cyber attacks, threat scores, malware events, severity levels, blocked attacks, failed logins, and security risks.
+An interactive **Cybersecurity Threat Analysis Dashboard** built using **Microsoft Power BI** to analyze cyber attacks, malware events, threat scores, risk levels, attack severity, blocked attacks, and security incidents.
 
-The dashboard provides an interactive view of cybersecurity incidents and helps identify attack patterns, high-risk areas, and security trends.
+The dashboard transforms cybersecurity data into interactive visual insights, helping users identify attack patterns, high-risk areas, targeted systems, and overall security trends.
 
 ---
 
-## 📊 Dashboard Preview
+## 🏠 Home Page
 
-### 🏠 Home
+The Home Page provides a simple navigation interface to explore the two main sections of the dashboard:
 
-![Cybersecurity Dashboard](Homepage.jpeg)
+- 📈 **Executive Overview** – High-level cybersecurity KPIs, risks, incidents, and attack trends.
+- 🛡️ **Threat Analysis** – Detailed analysis of attack patterns, severity, blocked attacks, failed logins, and targeted systems.
+
+![Home Page](Homepage.jpeg)
 
 ---
 
 ## 📈 Executive Overview
 
-The Executive Overview provides a high-level analysis of cybersecurity incidents, malware events, threat scores, attack types, incident status, protocols, target systems, and overall risk.
+The Executive Overview provides a summarized view of the cybersecurity environment.
+
+It analyzes:
+
+- Malware Events & Incident Status
+- Threat & Risk Scores
+- Attack Types
+- Target Systems
+- Network Protocols
+- Department-wise Analysis
+
+This page helps users quickly understand the **overall security situation and major areas of risk**.
 
 ![Executive Overview](Executivepage.jpeg)
 
@@ -24,49 +38,22 @@ The Executive Overview provides a high-level analysis of cybersecurity incidents
 
 ## 🛡️ Threat Analysis
 
-The Threat Analysis page provides detailed analysis of attack trends, severity levels, blocked attacks, failed logins, device types, destination IPs, and attack types.
+The Threat Analysis page provides a detailed view of cybersecurity activities and attack patterns.
 
-![Threat Analysis](Threatanalysispage.jpeg)
-
----
-
-## 🎯 Project Objectives
-
-- Analyze cybersecurity attack patterns
-- Monitor malware events and incidents
-- Identify high-risk attack types
-- Analyze threat scores
-- Monitor blocked and unblocked attacks
-- Study attack severity levels
-- Analyze failed login attempts
-- Identify frequently targeted systems
-- Support data-driven cybersecurity decision-making
-
----
-
-## 📌 Key Features
-
-### Executive Overview
-
-- Incident Status Analysis
-- Malware Event Analysis
-- Threat Score Monitoring
-- Attack Type Analysis
-- Target System Analysis
-- Protocol-wise Analysis
-- Department Filtering
-- Overall Risk Score
-
-### Threat Analysis
+It includes:
 
 - Attack Trends by Day
-- Destination IP Analysis
-- Failed Login Analysis
-- City-wise Filtering
-- Device Type Analysis
-- Severity-wise Attack Analysis
-- Blocked vs Unblocked Attacks
 - Attack Type Distribution
+- Severity Analysis
+- Blocked vs Unblocked Attacks
+- Failed Login Attempts
+- Destination IP Analysis
+- Device Type Analysis
+- City-wise Filtering
+
+This page helps users investigate **attack behavior, severity, and potential security concerns**.
+
+![Threat Analysis](Threatanalysispage.jpeg)
 
 ---
 
@@ -75,49 +62,43 @@ The Threat Analysis page provides detailed analysis of attack trends, severity l
 - **Microsoft Power BI**
 - **Power Query**
 - **DAX**
+- **Data Modeling**
 - **Data Visualization**
-- **Data Analysis**
 - **Cybersecurity Analytics**
 
 ---
 
-## 📊 Dashboard Insights
+## 🎯 Key Objectives
 
-The dashboard helps analyze:
+- Analyze cybersecurity attack patterns
+- Identify high-risk attack categories
+- Monitor threat and risk scores
+- Analyze incident severity and status
+- Identify targeted systems and devices
+- Analyze failed login activity
+- Compare blocked and unblocked attacks
+- Provide interactive security insights
 
-- Frequently occurring attack types
-- Targeted systems
-- Severity of cybersecurity incidents
-- Blocked attacks
-- Threat score distribution
-- Malware event trends
-- Failed login patterns
-- Security risks across departments and locations
+---
+
+## 🔄 Dashboard Workflow
+
+**Cybersecurity Data → Data Cleaning → Power Query → Data Modeling → DAX → Power BI Visualizations → Security Insights**
 
 ---
 
 ## 🎥 Project Demo
 
-▶️ **[Watch the Cybersecurity Dashboard Demo](https://youtu.be/9WLZdiv0v-g)**
+▶️ **[Watch the Dashboard Demo on YouTube](https://youtu.be/9WLZdiv0v-g)**
 
----
 
-## 📂 Dashboard Pages
+## 👩‍💻 Team
 
-| Page | Description |
-|---|---|
-| 🏠 Home | Dashboard navigation and overview |
-| 📈 Executive Overview | High-level cybersecurity KPIs and trends |
-| 🛡️ Threat Analysis | Detailed attack and threat analysis |
-
----
-
-## 👩‍💻 Author
-
-**Purva Munde**
-
+1.**Purva Munde**  
+B.Tech – Artificial Intelligence & Data Science
+2.**Sakshi Kairamkonda**
 B.Tech – Artificial Intelligence & Data Science
 
----
+**Areas of Interest:** AI • Data Analytics • Machine Learning • Cybersecurity • Power BI
 
-⭐ If you find this project useful, consider giving the repository a star!
+⭐ If you find this project useful, consider giving the repository a star.
