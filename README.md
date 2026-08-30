@@ -91,13 +91,11 @@ This page helps users investigate **attack behavior, severity, and potential sec
 
 ▶️ **[Watch the Dashboard Demo on YouTube](https://youtu.be/9WLZdiv0v-g)**
 
+---
+## 👩‍💻 Authors
 
-## 👩‍💻 Team
-
-1.**Purva Munde**  
-B.Tech – Artificial Intelligence & Data Science
-2.**Sakshi Kairamkonda**
-B.Tech – Artificial Intelligence & Data Science
+- **Purva Munde**
+- **Sakshi Kairamkonda**
 
 **Areas of Interest:** AI • Data Analytics • Machine Learning • Cybersecurity • Power BI
 
