@@ -1,6 +1,3 @@
-# Cybersecurity-Threat-Analysis-Dashboard
-Interactive Cybersecurity Threat Analysis Dashboard built using Power BI to analyze cyber attacks, threat scores, malware events, severity levels, blocked attacks, and security risks.
-
 # 🔐 Cybersecurity Threat Analysis Dashboard
 
 An interactive Cybersecurity Threat Analysis Dashboard developed using **Microsoft Power BI** to analyze cyber attacks, threat scores, malware events, severity levels, blocked attacks, failed logins, and security risks.
